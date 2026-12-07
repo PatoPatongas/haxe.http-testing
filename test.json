@@ -1,0 +1,15 @@
+{
+    "main":
+    {
+        "version": "1.0.0",
+        "download": "https://x.com/home"
+    },
+
+    "waves":
+    {
+        "wave1":
+        {
+            "version": "1.0.0"
+        }
+    }
+}
